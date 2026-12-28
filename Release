@@ -6,12 +6,10 @@ Version: 1.0
 Architectures: iphoneos-arm
 Components: main
 Description: iOS 10 jailbreak dependencies (Filza / AppSync)
-Date: Mon, 28 Dec 2026 14:24:40 UTC
+Date: Tue, 29 Dec 2026 01:35:00 UTC
 MD5Sum:
- f32eb506121c933d199393fbf0e5d963 6499 Packages
- ee7e4f78c5125806d42f26d479345e10 2555 Packages.gz
- a7672904c0db85224f098701230f00c9 2680 Packages.bz2
+ e9de744b6cb78acb5952eb23ecf3504e 6518 Packages
+SHA1:
+ e839dbb8ca73f28951b53ac64452f7cb106790f8 6518 Packages
 SHA256:
- eaaf17a738647dd6fd44cea241ff62002c663eed4b7e441aae05a7c8835d5232 6499 Packages
- c18995cd0cdcf16fccb65a93ad1a9f226ef26e1c6b2d22ba9bf0596bf0f80e41 2555 Packages.gz
- 66f56ede3856dd739c3144577a2e9796a276dc2886d0882fc15bb9d061b101d5 2680 Packages.bz2
+ d59a756ec8659f362a3c9345539396c042480012ae18725c2b2683d01c31ac81 6518 Packages
