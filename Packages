@@ -1,5 +1,6 @@
 Package: ai.akemi.appsyncunified
 Version: 116.2
+Priority: optional
 Architecture: iphoneos-arm
 Maintainer: Karen/あけみ <karen@akemi.ai>
 Installed-Size: 636
@@ -142,7 +143,7 @@ SHA1: 313cbc1e164f2816cd202dec91a9c266505db259
 SHA256: 04329d078f3394dbb72abe9f19c893a178ecc22704342efbedf0c9021a9cbdf8
 Section: Archiving
 Priority: important
-Description: de-compesses files in zip format
+Description: de-compresses files in zip format
 
 Package: zip
 Version: 2.32-6
@@ -158,4 +159,3 @@ SHA256: b2fa431b03ffd2f926dc4972c684c90c8a5f63af92b2674f634252d26c717d19
 Section: Archiving
 Priority: important
 Description: standard Windows compression tool
-
