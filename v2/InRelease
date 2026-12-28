@@ -1,0 +1,32 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: iOS10Deps
+Label: iOS10Deps
+Suite: stable
+Codename: stable
+Version: 1.0
+Architectures: iphoneos-arm
+Components: main
+Description: iOS 10 jailbreak dependencies (Filza / AppSync)
+Date: Tue, 29 Dec 2026 01:40:00 UTC
+MD5Sum:
+ 99ed3e83082aeac02caf974847579b92 6545 Packages
+SHA1:
+ 68247b716371a5a7274aecc5b47019e9cbee3a75 6545 Packages
+SHA256:
+ 66a7a9b8c01dc585e0a912c9c8ead17e381b2a57834880e4eff391a1ce1f9141 6545 Packages
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEEjvqlDowYWV4SWQ84JhbMMv05do0FAmsympsACgkQJhbMMv05
+do0T/wv+K2aNGH0Hj3bTeeEHXvG1xrPBgYXk5mmO9e/6fBFqn6dwxSbEQsj4Gmpv
+HYxDS+7Ub5AlboKglHKZhoVkaeKRULWtpJaRKhaCLILQKPp1BjEqz8rOw3lDYD1R
+RYFNc3LV00O/HnD2pFA44nQ23Zcaw55O+hZYnxNoHwukM5dOYkiLqzevi+wBzRNL
+KDjycKeHhX9e817gUHVNozQHdG0LJwoiAK10jKCOA1zfsu8DNjCD5MSLBdyrIHaY
+S+yofDP8wtEBUbEajfR+NaSJTE6kN0CJHE8yiNyohZtyj9HIclFe2zqZFHrcMBDT
+PdRJJsK5RNQy/tfCkoMPY2J2iXxn/rhMtlWQENkd6beaU10b0Guaj7VE7dIExtdV
+jCw4Glyx5D85qTzkCTjpLq48uHVMk0KH3ucvHKCE87KIiQ98E2mfyfvHx8EqWz41
+msL2DRQy8213p6DFyx+7mzQq0r5Ah81lfLxvkjy/lkAb13AhFTA8wLCcPDepY7cc
+SeAboT9d
+=tBDS
+-----END PGP SIGNATURE-----
