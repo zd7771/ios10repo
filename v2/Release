@@ -1,0 +1,15 @@
+Origin: iOS10Deps
+Label: iOS10Deps
+Suite: stable
+Codename: stable
+Version: 1.0
+Architectures: iphoneos-arm
+Components: main
+Description: iOS 10 jailbreak dependencies (Filza / AppSync)
+Date: Tue, 29 Dec 2026 01:40:00 UTC
+MD5Sum:
+ 99ed3e83082aeac02caf974847579b92 6545 Packages
+SHA1:
+ 68247b716371a5a7274aecc5b47019e9cbee3a75 6545 Packages
+SHA256:
+ 66a7a9b8c01dc585e0a912c9c8ead17e381b2a57834880e4eff391a1ce1f9141 6545 Packages
