@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: iOS10Deps
+Label: iOS10Deps
+Suite: stable
+Codename: stable
+Version: 1.1
+Architectures: iphoneos-arm
+Components: main
+Description: iOS 10 jailbreak deps and utilities
+Date: Tue, 29 Dec 2026 01:55:00 UTC
+MD5Sum:
+ afd7bc541f14b46c49552c97663a0ab2 9795 Packages
+ 73de566417fb5b978cd3370020fd1b31 3487 Packages.gz
+ bf1d981f67aa2939559734d0a5445edd 3563 Packages.bz2
+SHA1:
+ b4e024a6a2c4f26967808f954f489d24d7159293 9795 Packages
+ 533ad3a3bdf6b299b3e93da5c142b95f0c01698f 3487 Packages.gz
+ 7a0cef16e89459d8114438b8042bf05b3e064ca9 3563 Packages.bz2
+SHA256:
+ 3c5eddef261f1b83db206948856d02e91da1c68c31cd1c64528b130ee13a23d9 9795 Packages
+ 8c66ae58f4777ddeba6d1beae39410396d48f6932c5905b061d65761f083275f 3487 Packages.gz
+ 41ce606f30a4b91bc15eff0060d9a44985a971eb25763348771992574c43e6b6 3563 Packages.bz2
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEEjvqlDowYWV4SWQ84JhbMMv05do0FAmsyoUEACgkQJhbMMv05
+do3+1wv8Cu8+ewp+6vNtvFqaLX+T+ZAS53iCx/V9XIaQcNhUb9229hAPa3A0TxPP
+TAZIhJI4j8kutn4AGxzHhH/TOp3UEjCZJpwOu5hWt6MXtvW7tuOLlEP1cPdPuSIw
+5QDoh6qHIaF48JeKu/Bha4SaIzPmLLI2tuxq/PxkGJfomMHpvfBBr7C04LqNxMKr
+TzGwVo6u56KkWIhgAil/2mHCWa1I+Ji73P1hB9SEak/HYZ+Qa/L0wA23edrCPs09
+C87OaKkJoWZhhJTTPu3vx4b2zwThUcntaiaVOiLS2KSq64mWPTsfIoQDu1UDKQQ3
+NAUVYXMomdsY1A5ftAeLhrkamVrbFR2ejPDwqGb3kB2KRxeuy3kTZ4H98LzUwpSR
+LZUm8+krIK5Th4QeZzqKe+nMcJ1XWpbfAWea/BlraCDZNc7VoaWDUW6sG52iUtI8
+BIsZgeM/uS8m4btrgN16JEm6JikBro7G9zfC7doPnrKue80SoZYj8qrNJbImmJOS
+60beq/CL
+=asEI
+-----END PGP SIGNATURE-----
