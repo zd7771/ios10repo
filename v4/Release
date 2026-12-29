@@ -1,0 +1,21 @@
+Origin: iOS12Deps
+Label: iOS12Deps
+Suite: stable
+Codename: ios12
+Version: 1.0
+Architectures: iphoneos-arm
+Components: main
+Description: iOS 12 jailbreak dependencies (AppSync Unified / Filza)
+Date: Tue, 29 Dec 2026 14:43:02 UTC
+MD5Sum:
+ 2d6d4983f8426568f32a6018d28158e6 6536 Packages
+ 7b3da29ce337e6396aa82ef26714cd2b 2554 Packages.gz
+ a6b8bc1f4707d48c9f75a3cf4c50e5f9 2685 Packages.bz2
+SHA1:
+ 3c865fc145d17e98225924f93e7a7c461a61bc46 6536 Packages
+ 71834ca2a991cef97765ce8805de22c0c20ad3b6 2554 Packages.gz
+ 5c1ea85d2161e2f33de5d7d099119106cae22015 2685 Packages.bz2
+SHA256:
+ 532c2472e3c6819415878a7619ca6edde409690f76e9e1c5ac1bf033d5d0188d 6536 Packages
+ 34405edaa08d31bded9ac970908eb50c6f009c27dd385bab25cc4f9d3e244fa6 2554 Packages.gz
+ e992df83ce28ffa8eda5a911605af14dcdb03b776c07494757a63c90d51bb4f8 2685 Packages.bz2
