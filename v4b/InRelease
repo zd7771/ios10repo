@@ -1,0 +1,40 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: iOS12Deps
+Label: iOS12Deps
+Suite: stable
+Codename: ios12
+Version: 1.0
+Architectures: iphoneos-arm
+Components: main
+Description: iOS 12 jailbreak dependencies (AppSync Unified / Filza)
+Date: Tue, 29 Dec 2026 14:48:47 UTC
+MD5Sum:
+ 2d6d4983f8426568f32a6018d28158e6 6536 Packages
+ 7b3da29ce337e6396aa82ef26714cd2b 2554 Packages.gz
+ a6b8bc1f4707d48c9f75a3cf4c50e5f9 2685 Packages.bz2
+SHA1:
+ 3c865fc145d17e98225924f93e7a7c461a61bc46 6536 Packages
+ 71834ca2a991cef97765ce8805de22c0c20ad3b6 2554 Packages.gz
+ 5c1ea85d2161e2f33de5d7d099119106cae22015 2685 Packages.bz2
+SHA256:
+ 532c2472e3c6819415878a7619ca6edde409690f76e9e1c5ac1bf033d5d0188d 6536 Packages
+ 34405edaa08d31bded9ac970908eb50c6f009c27dd385bab25cc4f9d3e244fa6 2554 Packages.gz
+ e992df83ce28ffa8eda5a911605af14dcdb03b776c07494757a63c90d51bb4f8 2685 Packages.bz2
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEv7NJxNIhE/Yt+vFevxxnXBLLcIEFAmszyE8ACgkQvxxnXBLL
+cIGofA/+MFcH+KQ2SvePs8LDz8alIlRusWYRT5j6jAsWiu+7IQ0J3LyLYYR9/F56
+mJpqg//NFYk3ctZFFoxFPT2BZqp17YfDf/UG+5gSUbO8hPEOUVDacSuzgLP6YfqR
+dRXpFly+0HUutwhL6gF56dbTu/c7GLkRIt+uLm2LRkSWW3VysrdayF8j+pHu8rnG
+vWuzSFk5c6vQesr1WniwdE9nQQGfnlmow5f/jfQZCrlA4w1bow3og9oq5S1LVzoS
+adQEL4xBbUUgmoHGJlKbfreGWcnGAMCMHIf/fzqf4/gDl0DtENoxaLH2t2xquL4i
+Yzjl0v/47vO++iSueUKkRp1jJoLHaOhE4bOpRSO4z5Pr49xQk4VNqso4pYS4Q1Jo
+tfpz/jXnbg68fdKbUOITL+Hud8VpFk/A+3Kd9pvNUUU+D2JbUpCx9AxDtyUh454p
+jOsyRe4zRvkwmMcoLAeXFfR/I7kdImex77cwthumXw1Pc/FKuYj04u3r9nPYa6Tp
+Bu6zqn6BSbLM070P027IcatNarKY6VYxne+ZeKxH40AFr4KWe9/lp/0v+BTUgcXV
+aoyv7hi6dMkH68WDqKYC3divEYM9AQVoGeoj5rdh3TEQsMRkx3jopSfKdydvZUpv
+m9hT3vpNjFeNt6RBBv3aJ/+IEyJjeCPW3eS+KeRYGuUQ2DKlVJg=
+=ScIN
+-----END PGP SIGNATURE-----
